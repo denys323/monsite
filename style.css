@@ -1,0 +1,41 @@
+/* Loader */
+#loader{position:fixed;top:0;left:0;right:0;bottom:0;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#fff;z-index:9999;}
+#loader-text{font-size:48px;font-weight:bold;color:black;margin-bottom:20px;}
+#progress-bar-container{width:300px;height:20px;background:#ccc;border-radius:10px;overflow:hidden;}
+#progress-bar{height:100%;width:0%;background:green;transition:width 0.1s;border-radius:10px;}
+
+/* Main */
+#main{position:relative;height:100vh;width:100vw;overflow:hidden;}
+#background{position:fixed;top:0;left:0;right:0;bottom:0;background:url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;filter:brightness(0.7);z-index:0;}
+#header{position:absolute;top:10px;left:10px;z-index:2;}
+#settings-btn{font-size:24px;background:none;border:none;cursor:pointer;}
+
+/* Bureau icônes */
+#desktop{position:absolute;top:0;left:0;right:0;bottom:0;z-index:1;display:flex;flex-wrap:wrap;padding:20px;gap:20px;}
+.desktop-icon{width:80px;height:100px;background:rgba(255,255,255,0.6);border:1px solid #000;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;user-select:none;font-weight:bold;font-size:14px;transition:transform 0.2s;}
+.desktop-icon:hover{transform:scale(1.1);}
+.icon-img{width:50px;height:50px;margin-bottom:5px;}
+.icon-label{margin-top:2px;text-align:center;font-size:12px;}
+#home{position:absolute;top:40%;left:50%;transform:translate(-50%,-50%);font-size:64px;color:black;z-index:2;pointer-events:none;}
+
+/* Barre des tâches */
+#taskbar{position:absolute;top:50%;right:20px;transform:translateY(-50%);background:#222;padding:15px;display:flex;flex-direction:column;gap:15px;border-radius:20px;box-shadow:0 0 15px rgba(0,0,0,0.4);z-index:2;}
+.task-btn{width:60px;height:60px;border-radius:50%;background:#444;color:white;border:none;cursor:pointer;font-weight:bold;font-size:18px;display:flex;align-items:center;justify-content:center;transition:transform 0.2s,background 0.2s;}
+.task-btn:hover{background:#00cc00;transform:scale(1.1);}
+.icon-img-small{width:30px;height:30px;}
+
+/* Menus */
+.menu{position:absolute;top:100px;left:50%;transform:translateX(-50%) scale(0.8);width:400px;height:300px;background:white;border:2px solid black;display:none;z-index:10;border-radius:10px;box-shadow:0 5px 20px rgba(0,0,0,0.3);transition:transform 0.3s ease,opacity 0.3s ease;opacity:0;}
+.menu.show{display:block;transform:translateX(-50%) scale(1);opacity:1;}
+.menu-header{background:#eee;padding:10px;display:flex;justify-content:space-between;font-weight:bold;cursor:grab;border-top-left-radius:10px;border-top-right-radius:10px;}
+.menu-header:active{cursor:grabbing;}
+.menu-content{padding:10px;overflow:auto;height:calc(100% - 40px);}
+.close-btn{cursor:pointer;font-size:18px;}
+.menu-resizer{width:15px;height:15px;position:absolute;right:0;bottom:0;cursor:nwse-resize;background:linear-gradient(45deg,#aaa 25%,transparent 25%,transparent 50%,#aaa 50%,#aaa 75%,transparent 75%,transparent);background-size:6px 6px;border-bottom-right-radius:4px;}
+
+/* Calculatrice boutons */
+#calc-buttons button{width:60px;height:40px;margin:2px;font-size:18px;cursor:pointer;}
+
+/* Explorateur */
+.folder{width:100px;height:100px;background:rgba(0,150,255,0.2);border:1px solid #000;border-radius:5px;display:flex;align-items:center;justify-content:center;text-align:center;cursor:pointer;position:relative;user-select:none;}
+.folder:hover{background:rgba(0,150,255,0.4);}
